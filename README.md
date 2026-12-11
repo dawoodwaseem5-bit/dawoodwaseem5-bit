@@ -47,7 +47,7 @@
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **Afraz Apparel** | E-commerce storefront for a clothing brand | Next.js, React, TypeScript, Tailwind CSS | [Live](https://afraz-apparel.vercel.app) · [Code](https://github.com/dawoodwaseem5-bit/AfrazApparel) |
+| **Afraz Apparel** | E-commerce storefront for a clothing brand | Next.js, React, TypeScript, Tailwind CSS | [Live](https://www.afrazapparel.com) · [Code](https://github.com/dawoodwaseem5-bit/AfrazApparel) |
 | **Nutri-Track** | Nutrition tracking web app | React, Node.js, MongoDB | [Live](https://nutri-track-one-livid.vercel.app) · [Code](https://github.com/dawoodwaseem5-bit/Nutri-Track) |
 | **Music Recommender** | Lyrics-based song recommendations with mood and artist exploration, playlists and user profiles | Python, Streamlit, MongoDB | [Code](https://github.com/dawoodwaseem5-bit/Music_Recommender) |
 | **Inventory Management System** | Inventory and stock management application | C#, JavaScript | [Code](https://github.com/dawoodwaseem5-bit/Inventory-Management-System) |
