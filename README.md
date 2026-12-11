@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Dawood Waseem</h1>
-<h3 align="center">Full-Stack Developer building web and mobile applications</h3>
+<h3 align="center">Software Executive at Astrik | Full-Stack Developer</h3>
 
 <p align="center">
   <a href="https://dawoodwaseem.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -9,7 +9,8 @@
 
 ## About Me
 
-- Future Tech Leaders Intern at **Astrik**, Karachi (2026), selected from over 1,000 applicants.
+- Software Executive at **Astrik**, Karachi (Oct 2026 to present), building Synclo, an AI-native ERP platform.
+- Previously an Intern in Astrik's Future Tech Leaders Internship Program 2026 (Jul to Oct 2026), selected from over 1,000 applicants.
 - BS Information Technology at **Bahria University**, CGPA 3.85.
 - I build full-stack web apps with React, Next.js and Node.js, and mobile apps with Flutter and Firebase.
 - Open to software engineering roles and collaborations.
