@@ -81,7 +81,7 @@ Selected for the **Future Tech Leaders Internship Program** from 1,000+ applican
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dawoodwaseem5-bit&show_icons=true&theme=github_dark&hide_border=true" height="160" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=dawoodwaseem5-bit&show_icons=true&theme=github_dark&hide_border=true&hide=stars,prs,issues,contribs" height="160" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dawoodwaseem5-bit&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="160" alt="Top languages"/>
 </p>
 
